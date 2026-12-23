@@ -554,5 +554,7 @@
  "Gerät": "Dispositivo",
  "Zu viele falsche Codes. Bitte eine Minute warten und den neuen Code aus der Steuerung nehmen.": "Demasiados códigos erróneos. Espera un minuto y usa el nuevo código del panel de control.",
  "Der Code stimmt nicht oder ist abgelaufen. Den aktuellen Code zeigt die Steuerung am Zwift-PC.": "El código no es correcto o ha caducado. El panel de control en el PC de Zwift muestra el código actual.",
- "Dieses Gerät ist nicht gekoppelt. Im Menü „Gerät koppeln“ wählen und den Code aus der Steuerung am Zwift-PC eingeben oder den QR-Code dort scannen.": "Este dispositivo no está emparejado. Elige «Emparejar dispositivo» en el menú e introduce el código del panel de control en el PC de Zwift, o escanea allí el código QR."
+ "Dieses Gerät ist nicht gekoppelt. Im Menü „Gerät koppeln“ wählen und den Code aus der Steuerung am Zwift-PC eingeben oder den QR-Code dort scannen.": "Este dispositivo no está emparejado. Elige «Emparejar dispositivo» en el menú e introduce el código del panel de control en el PC de Zwift, o escanea allí el código QR.",
+ "Automatik-Lenkung braucht auf dem Mac die Bedienungshilfen-Freigabe: Systemeinstellungen → Datenschutz & Sicherheit → Bedienungshilfen → Terminal (bei Start über SSH: sshd) freischalten und ZIDEKICK neu starten.": "El pilotaje automático necesita el permiso de accesibilidad en el Mac: Ajustes del Sistema → Privacidad y seguridad → Accesibilidad → permitir Terminal (sshd si se inicia por SSH) y reiniciar ZIDEKICK.",
+ "Der macOS-Helfer für die Automatik-Lenkung ließ sich nicht starten. Fehlen die Xcode Command Line Tools (swiftc)?": "No se pudo iniciar el asistente de macOS para el pilotaje automático. ¿Faltan las Xcode Command Line Tools (swiftc)?"
 }
